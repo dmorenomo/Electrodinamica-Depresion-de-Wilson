@@ -9,7 +9,7 @@ Proyecto final de Electrodinámica II (2026-2). Este repositorio reúne la teor�
 - Sus resultados ya calculados (`resultados/hinode/`), con los que el análisis corre **sin descargar nada**.
 - `analisis_s5s6/revision_215.py`: revisión del barrido 215 con los perfiles invertidos (campo por centro de gravedad, ajuste de $B_0$ y $R$).
 - `analisis_s5s6/comparacion_loptien.py`: ubica nuestros resultados frente a las 24 observaciones de Hinode de Löptien et al. (2020) (`data/loptien/loptien2020_tabla1.csv`).
-- La parte escrita: S1 y un borrador del informe.
+- La parte escrita: la teoría, el procedimiento y un borrador del informe.
 - `analisis_s5s6/s5s6_hinode.py`. Descompone $Z_W$ en presión magnética y curvatura y **mide** cuánto cambia la escala de altura del campo, $L'=dL/dz$ (o sea $n=1/L'$), con la divergencia horizontal de Hinode en tres alturas, en lugar de calibrarla con Löptien.
 
 ## Empezar
