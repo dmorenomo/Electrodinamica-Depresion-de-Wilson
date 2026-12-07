@@ -33,12 +33,12 @@ python analisis_s5s6/hinode_directo_sensibilidad.py
 | Archivo | Contenido |
 |---|---|
 | [`docs/procedimiento_s5s6.md`](docs/procedimiento_s5s6.md) | **Procedimiento. Empezar aquí.** Datos disponibles, propuesta de trabajo, resultados preliminares y procedimiento paso a paso |
-| [`docs/informe_borrador.md`](docs/informe_borrador.md) | Borrador del informe completo (S1–S6) con tablas y figuras |
+| [`docs/informe_borrador.md`](docs/informe_borrador.md) | Borrador del informe completo con tablas y figuras |
 | [`docs/teoria_s1.md`](docs/teoria_s1.md) | Teoría: del tensor de Maxwell al balance con curvatura, la caja y las cifras |
 | [`docs/teoria_s5s6.md`](docs/teoria_s5s6.md) | Teoría: tensor de Maxwell, modelo autosimilar, $C$ en función de $L'$, cómo Hinode mide $L'$, atmósferas |
 | [`docs/hinode.md`](docs/hinode.md) | La comparación Hinode–HMI y por qué el método de Löptien no da $z_{div}$ con estos datos |
-| [`docs/proyecto_hmi.md`](docs/proyecto_hmi.md) | README del proyecto original con SDO/HMI (S2–S6 con las 10 ventanas, notebooks 01–04) |
-| [`docs/simulacion.md`](docs/simulacion.md) | Deducciones de S2 y resultados de S5/S6 con HMI para las 10 ventanas del proyecto |
+| [`docs/proyecto_hmi.md`](docs/proyecto_hmi.md) | README del proyecto original con SDO/HMI (las 10 ventanas y los notebooks 01–04) |
+| [`docs/simulacion.md`](docs/simulacion.md) | Deducciones y resultados con HMI para las 10 ventanas del proyecto |
 
 ## Resultado en una línea
 
