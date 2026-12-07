@@ -3,6 +3,14 @@
 **Ley de Gauss magnética y tensor de esfuerzos de Maxwell aplicados a manchas solares.**
 Proyecto final de Electrodinámica II (2026-2). Este repositorio reúne la teoría (del tensor de esfuerzos de Maxwell a la depresión de Wilson, en [`docs/teoria_s1.md`](docs/teoria_s1.md) y [`docs/teoria_s5s6.md`](docs/teoria_s5s6.md)) y el procedimiento para aplicarla a los datos de Hinode y SDO/HMI, paso a paso, en [`docs/procedimiento_s5s6.md`](docs/procedimiento_s5s6.md).
 
+## Objetivo del análisis con Hinode
+
+Hinode es una validación independiente: HMI da la muestra y Hinode da la prueba. Sirve para tres cosas:
+
+1. **Comprobar que el resultado no depende del instrumento.** Hinode/SP tiene unas 3 veces más resolución que HMI, y en la mancha 11692 los dos dan los mismos $B_0$, $R$, $L$ y $Z_W$.
+2. **Medir cómo cambia el campo con la altura.** Los tres nodos en $\log\tau$ de la inversión permiten medir $L'$ con $\nabla\cdot\mathbf B=0$, algo que HMI no permite. Eso pone a prueba la contribución de la curvatura.
+3. **Compararse en igualdad de condiciones con Löptien et al.**, que usan el mismo telescopio. Así, la diferencia con su $z_{div}$ no se puede atribuir al instrumento.
+
 ## Qué hay aquí
 
 - La integración Hinode–HMI del proyecto original (rama `integracion-hinode`): lectura de las inversiones MODEST, alineación con HMI, alturas de los nodos ($z_{rel}$) y método de Löptien.
