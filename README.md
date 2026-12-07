@@ -1,16 +1,16 @@
-# Depresión de Wilson con Hinode y SDO/HMI: S5 y S6
+# Depresión de Wilson con Hinode y SDO/HMI: teoría y procedimiento
 
 **Ley de Gauss magnética y tensor de esfuerzos de Maxwell aplicados a manchas solares.**
-Proyecto final de Electrodinámica II (2026-2). Esta carpeta reúne todo lo que tiene que ver con los datos de Hinode, separado del repositorio original, y agrega el análisis de S5 y S6 sobre esos datos.
+Proyecto final de Electrodinámica II (2026-2). Este repositorio reúne la teoría (del tensor de esfuerzos de Maxwell a la depresión de Wilson, en [`docs/teoria_s1.md`](docs/teoria_s1.md) y [`docs/teoria_s5s6.md`](docs/teoria_s5s6.md)) y el procedimiento para aplicarla a los datos de Hinode y SDO/HMI, paso a paso, en [`docs/procedimiento_s5s6.md`](docs/procedimiento_s5s6.md).
 
 ## Qué hay aquí
 
 - La integración Hinode–HMI del proyecto original (rama `integracion-hinode`): lectura de las inversiones MODEST, alineación con HMI, alturas de los nodos ($z_{rel}$) y método de Löptien.
-- Sus resultados ya calculados (`resultados/hinode/`), con los que S5 y S6 corren **sin descargar nada**.
+- Sus resultados ya calculados (`resultados/hinode/`), con los que el análisis corre **sin descargar nada**.
 - `analisis_s5s6/revision_215.py`: revisión del barrido 215 con los perfiles invertidos (campo por centro de gravedad, ajuste de $B_0$ y $R$).
 - `analisis_s5s6/comparacion_loptien.py`: ubica nuestros resultados frente a las 24 observaciones de Hinode de Löptien et al. (2020) (`data/loptien/loptien2020_tabla1.csv`).
 - La parte escrita: S1 y un borrador del informe.
-- `analisis_s5s6/s5s6_hinode.py`. Hace la descomposición de $Z_W$ de S5 y, para S6, **mide** cuánto cambia la escala de altura del campo, $L'=dL/dz$ (o sea $n=1/L'$), con la divergencia horizontal de Hinode en tres alturas, en lugar de calibrarla con Löptien.
+- `analisis_s5s6/s5s6_hinode.py`. Descompone $Z_W$ en presión magnética y curvatura y **mide** cuánto cambia la escala de altura del campo, $L'=dL/dz$ (o sea $n=1/L'$), con la divergencia horizontal de Hinode en tres alturas, en lugar de calibrarla con Löptien.
 
 ## Empezar
 
@@ -32,10 +32,10 @@ python analisis_s5s6/hinode_directo_sensibilidad.py
 
 | Archivo | Contenido |
 |---|---|
-| [`docs/procedimiento_s5s6.md`](docs/procedimiento_s5s6.md) | **Empezar aquí.** Datos disponibles, propuesta de trabajo, resultados preliminares y procedimiento paso a paso |
+| [`docs/procedimiento_s5s6.md`](docs/procedimiento_s5s6.md) | **Procedimiento. Empezar aquí.** Datos disponibles, propuesta de trabajo, resultados preliminares y procedimiento paso a paso |
 | [`docs/informe_borrador.md`](docs/informe_borrador.md) | Borrador del informe completo (S1–S6) con tablas y figuras |
-| [`docs/teoria_s1.md`](docs/teoria_s1.md) | S1: del tensor de Maxwell al balance con curvatura, la caja y las cifras |
-| [`docs/teoria_s5s6.md`](docs/teoria_s5s6.md) | La física: tensor de Maxwell, modelo autosimilar, $C$ en función de $L'$, cómo Hinode mide $L'$, atmósferas |
+| [`docs/teoria_s1.md`](docs/teoria_s1.md) | Teoría: del tensor de Maxwell al balance con curvatura, la caja y las cifras |
+| [`docs/teoria_s5s6.md`](docs/teoria_s5s6.md) | Teoría: tensor de Maxwell, modelo autosimilar, $C$ en función de $L'$, cómo Hinode mide $L'$, atmósferas |
 | [`docs/hinode.md`](docs/hinode.md) | La comparación Hinode–HMI y por qué el método de Löptien no da $z_{div}$ con estos datos |
 | [`docs/proyecto_hmi.md`](docs/proyecto_hmi.md) | README del proyecto original con SDO/HMI (S2–S6 con las 10 ventanas, notebooks 01–04) |
 | [`docs/simulacion.md`](docs/simulacion.md) | Deducciones de S2 y resultados de S5/S6 con HMI para las 10 ventanas del proyecto |
@@ -53,11 +53,11 @@ src/                 módulos del proyecto (hinode, zrel, loptien, autosimilar, 
                      perfiles y la pipeline de HMI: download, cleaning, analysis, segmentation, ...)
 src/datos/           Modelo S para el Sol tranquilo profundo
 scripts/hinode/      descargar_hmi → pipeline_hmi → preparar_hinode → comparar (necesitan datos crudos)
-analisis_s5s6/       s5s6_hinode.py (S5/S6), comparacion_loptien.py, revision_215.py, figura_s1_caja.py
+analisis_s5s6/       s5s6_hinode.py (descomposición y $L'$), comparacion_loptien.py, revision_215.py, figura_s1_caja.py
 data/loptien/        tabla 1 de Löptien et al. (2020) transcrita
 tests/               test_s5s6, test_zrel, test_loptien
-resultados/hinode/   tablas de la comparación Hinode–HMI (entrada de S5/S6)
-resultados/s5s6/     salida de S5/S6 y de la revisión del 215
+resultados/hinode/   tablas de la comparación Hinode–HMI (entrada del análisis)
+resultados/s5s6/     salida del análisis y de la revisión del 215
 data/hmi/            estado de la descarga de HMI de los 3 barridos
 resultados/modelo_zw_nivel2.csv   Z_W y n calibrado de las 10 ventanas HMI (referencia Löptien)
 docs/                teoría, procedimiento, documentos del proyecto y figuras
