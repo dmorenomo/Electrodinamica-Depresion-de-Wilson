@@ -31,7 +31,7 @@ CATALOG_DIR = DATA_DIR / 'catalog'    # SRS de NOAA de las manchas propias
 PREVIOUS_PROJECT_RAW = ROOT / 'sun_spots_pulsation' / 'data' / 'raw'
 
 # ── JSOC ────────────────────────────────────────────────────────────────────
-NOTIFY_EMAIL = 'thomas.quamtum@gmail.com'  # tiene que estar registrado en JSOC para exportar
+NOTIFY_EMAIL = 'tu_correo@ejemplo.com'  # regístralo en JSOC: http://jsoc.stanford.edu/ajax/register_email.html
 
 #: Las tres series de cutouts (todas a 720 s). El continuo es `Ic_720s` y no
 #: `Ic_noLimbDark_720s` porque la corrección por oscurecimiento al limbo se hace en 02.
